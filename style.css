@@ -1,0 +1,115 @@
+
+
+
+
+.navbar{
+    background-color: blue;
+    color: white;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+    display: flex;   
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.navbar button{
+    border: 10px;
+    border-radius: 2px;
+}
+.intro-section{
+    background-color: aquamarine;
+    height: 180px;
+    display:flex;
+    justify-content: space-around;
+
+}
+.text{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+}
+.experience-section{
+    display: flex;
+    justify-content: center;
+}
+.experience-card{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    align-items: center;
+    padding: 5px 5px;
+    border: 2px solid white;
+    width: 150px;
+    height: 100px;
+    justify-content: center;
+}
+.service-cards{
+    line-height: 2px; ;
+    display: flex;
+    padding: 30px;
+   
+}
+.service-card1{
+    background-color:black;
+    color: white;  
+    text-align: center;
+    font-size: small; 
+    border: 3px solid white;
+    margin: 30px;
+    border-radius: 6px;
+    justify-content: center;
+        
+ 
+}
+.service-card1 p{
+    text-align:center;
+    
+}   
+.my-service h1{
+    justify-content: center;
+    text-align: center;
+      
+}
+
+.contact-all{
+    background-color:aquamarine;
+    display: flex;
+    justify-content:space-around;
+
+}
+.contact-info ul{
+      list-style: none;
+}
+.contact-info a{
+    text-decoration: none;
+}
+.contact-form{
+    background-color: antiquewhite;
+    margin: 30px;
+    border: 15px;
+    border-radius: 5px;
+    padding: 10px;
+    
+}
+
+
+
+
+
+    
+    
+    
+
+
+    
+
+
+
+
+
+
+
